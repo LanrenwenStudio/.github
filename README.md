@@ -12,7 +12,7 @@
 
 <table align="center" width="100%">
   <tr>
-    <td align="center" width="20%" valign="top">
+    <td align="center" width="33%" valign="top">
       <a href="https://keylaunch.lanrenwen.com/">
         <img src="https://raw.githubusercontent.com/LanrenwenStudio/.github/main/assets/profile-apps/keylaunch.png" width="80" height="80" alt="KeyLaunch icon"><br><br>
         <code>KeyLaunch</code>
@@ -20,37 +20,21 @@
       <br><br>
       <sub>macOS 全局快捷键切换</sub>
     </td>
-    <td align="center" width="20%" valign="top">
-      <a href="https://pauseloop.lanrenwen.com/">
-        <img src="https://raw.githubusercontent.com/LanrenwenStudio/.github/main/assets/profile-apps/pauseloop.png" width="80" height="80" alt="PauseLoop icon"><br><br>
-        <code>PauseLoop</code>
-      </a>
-      <br><br>
-      <sub>macOS 护眼与定时休息</sub>
-    </td>
-    <td align="center" width="20%" valign="top">
-      <a href="https://englishcc.com">
-        <img src="https://raw.githubusercontent.com/LanrenwenStudio/.github/main/assets/profile-apps/englishcc.png" width="80" height="80" alt="English CC icon"><br><br>
-        <code>English CC</code>
+    <td align="center" width="33%" valign="top">
+      <a href="https://englishcc.com/">
+        <img src="https://raw.githubusercontent.com/LanrenwenStudio/.github/main/assets/profile-apps/englishcc.png" width="80" height="80" alt="EnglishCC icon"><br><br>
+        <code>EnglishCC</code>
       </a>
       <br><br>
       <sub>YouTube 英语字幕增强</sub>
     </td>
-    <td align="center" width="20%" valign="top">
-      <a href="https://sidestash.lanrenwen.com/">
-        <img src="https://raw.githubusercontent.com/LanrenwenStudio/.github/main/assets/profile-apps/side-stash.png" width="80" height="80" alt="Side Stash icon"><br><br>
-        <code>Side Stash</code>
+    <td align="center" width="33%" valign="top">
+      <a href="https://pawfar.lanrenwen.com/">
+        <img src="https://raw.githubusercontent.com/LanrenwenStudio/.github/main/assets/profile-apps/pawfar.png" width="80" height="80" alt="PawFar icon"><br><br>
+        <code>PawFar</code>
       </a>
       <br><br>
-      <sub>侧边栏片段暂存</sub>
-    </td>
-    <td align="center" width="20%" valign="top">
-      <a href="https://xtoeagle.lanrenwen.com/">
-        <img src="https://raw.githubusercontent.com/LanrenwenStudio/.github/main/assets/profile-apps/x-to-eagle.png" width="80" height="80" alt="X to Eagle icon"><br><br>
-        <code>X to Eagle</code>
-      </a>
-      <br><br>
-      <sub>推文素材与灵感保存至 Eagle</sub>
+      <sub>macOS 护眼拍屏小爪伴侣</sub>
     </td>
   </tr>
 </table>

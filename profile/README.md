@@ -12,7 +12,7 @@
 
 <table align="center" width="100%">
   <tr>
-    <td align="center" width="20%" valign="top">
+    <td align="center" width="33%" valign="top">
       <a href="https://keylaunch.lanrenwen.com/">
         <img src="../assets/profile-apps/keylaunch.png" width="76" height="76" alt="KeyLaunch icon"><br><br>
         <code>KeyLaunch (键启)</code>
@@ -23,19 +23,8 @@
         快捷启动与调度
       </sub>
     </td>
-    <td align="center" width="20%" valign="top">
-      <a href="https://pauseloop.lanrenwen.com/">
-        <img src="../assets/profile-apps/pauseloop.png" width="76" height="76" alt="PauseLoop icon"><br><br>
-        <code>PauseLoop</code>
-      </a>
-      <br><br>
-      <sub>
-        Focus & Break Timer<br>
-        专注与打卡提醒
-      </sub>
-    </td>
-    <td align="center" width="20%" valign="top">
-      <a href="https://englishcc.com">
+    <td align="center" width="33%" valign="top">
+      <a href="https://englishcc.com/">
         <img src="../assets/profile-apps/englishcc.png" width="76" height="76" alt="EnglishCC icon"><br><br>
         <code>EnglishCC</code>
       </a>
@@ -45,26 +34,15 @@
         双语字幕与悬浮查词
       </sub>
     </td>
-    <td align="center" width="20%" valign="top">
-      <a href="https://sidestash.lanrenwen.com/">
-        <img src="../assets/profile-apps/side-stash.png" width="76" height="76" alt="Side Stash icon"><br><br>
-        <code>Side Stash</code>
+    <td align="center" width="33%" valign="top">
+      <a href="https://pawfar.lanrenwen.com/">
+        <img src="../assets/profile-apps/pawfar.png" width="76" height="76" alt="PawFar icon"><br><br>
+        <code>PawFar</code>
       </a>
       <br><br>
       <sub>
-        Side Panel Snippet Manager<br>
-        侧边栏片段暂存
-      </sub>
-    </td>
-    <td align="center" width="20%" valign="top">
-      <a href="https://xtoeagle.lanrenwen.com/">
-        <img src="../assets/profile-apps/x-to-eagle.png" width="76" height="76" alt="X to Eagle icon"><br><br>
-        <code>X to Eagle</code>
-      </a>
-      <br><br>
-      <sub>
-        X Media & Prompt Exporter<br>
-        推文素材与灵感保存
+        Eye-Rest Paw Companion<br>
+        护眼拍屏小爪伴侣
       </sub>
     </td>
   </tr>
